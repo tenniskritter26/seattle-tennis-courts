@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
-  "captured_at": "2026-11-28T22:38:37.742619-08:00",
-  "captured_at_display": "November 28, 2026 at 10:38 PM PST",
+  "date": "2026-11-30",
+  "captured_at": "2026-11-29T08:49:53.946576-08:00",
+  "captured_at_display": "November 29, 2026 at 8:49 AM PST",
   "window": "8:00am \u2013 4:00pm",
   "parks": {
     "Bryant Playground": {
@@ -180,25 +180,12 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "09:45",
-              "start_min": 420,
-              "end_min": 585
-            },
-            {
-              "start": "11:15",
               "end": "22:00",
-              "start_min": 675,
+              "start_min": 420,
               "end_min": 1320
             }
           ],
-          "reserved_in_window": [
-            {
-              "start": "9:45am",
-              "end": "11:15am",
-              "start_min": 585,
-              "end_min": 675
-            }
-          ]
+          "reserved_in_window": []
         },
         "Court 06": {
           "resource_id": 358,
@@ -206,14 +193,8 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "20:00",
-              "start_min": 420,
-              "end_min": 1200
-            },
-            {
-              "start": "21:30",
               "end": "22:00",
-              "start_min": 1290,
+              "start_min": 420,
               "end_min": 1320
             }
           ],
@@ -225,14 +206,8 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "20:00",
-              "start_min": 420,
-              "end_min": 1200
-            },
-            {
-              "start": "21:30",
               "end": "22:00",
-              "start_min": 1290,
+              "start_min": 420,
               "end_min": 1320
             }
           ],
@@ -244,14 +219,8 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "20:00",
-              "start_min": 420,
-              "end_min": 1200
-            },
-            {
-              "start": "21:30",
               "end": "22:00",
-              "start_min": 1290,
+              "start_min": 420,
               "end_min": 1320
             }
           ],
@@ -504,8 +473,14 @@
           "available_slots": [
             {
               "start": "08:30",
-              "end": "23:00",
+              "end": "11:30",
               "start_min": 510,
+              "end_min": 690
+            },
+            {
+              "start": "12:30",
+              "end": "23:00",
+              "start_min": 750,
               "end_min": 1380
             }
           ],
@@ -515,6 +490,12 @@
               "end": "8:30am",
               "start_min": 480,
               "end_min": 510
+            },
+            {
+              "start": "11:30am",
+              "end": "12:30pm",
+              "start_min": 690,
+              "end_min": 750
             }
           ]
         },
@@ -543,7 +524,7 @@
   },
   "summary": {
     "total_courts": 35,
-    "courts_with_reservations": 3,
-    "courts_fully_free": 32
+    "courts_with_reservations": 2,
+    "courts_fully_free": 33
   }
 }
