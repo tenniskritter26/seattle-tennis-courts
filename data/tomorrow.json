@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "captured_at": "2026-12-12T17:53:41.764828-08:00",
-  "captured_at_display": "December 12, 2026 at 5:53 PM PST",
+  "date": "2026-12-14",
+  "captured_at": "2026-12-13T07:44:34.933789-08:00",
+  "captured_at_display": "December 13, 2026 at 7:44 AM PST",
   "window": "8:00am \u2013 4:00pm",
   "parks": {
     "Bryant Playground": {
@@ -167,12 +167,25 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "22:00",
+              "end": "08:00",
               "start_min": 420,
+              "end_min": 480
+            },
+            {
+              "start": "09:30",
+              "end": "22:00",
+              "start_min": 570,
               "end_min": 1320
             }
           ],
-          "reserved_in_window": []
+          "reserved_in_window": [
+            {
+              "start": "8:00am",
+              "end": "9:30am",
+              "start_min": 480,
+              "end_min": 570
+            }
+          ]
         },
         "Court 05": {
           "resource_id": 357,
@@ -206,25 +219,12 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "14:00",
-              "start_min": 420,
-              "end_min": 840
-            },
-            {
-              "start": "16:15",
               "end": "22:00",
-              "start_min": 975,
+              "start_min": 420,
               "end_min": 1320
             }
           ],
-          "reserved_in_window": [
-            {
-              "start": "2:00pm",
-              "end": "4:00pm",
-              "start_min": 840,
-              "end_min": 960
-            }
-          ]
+          "reserved_in_window": []
         },
         "Court 08": {
           "resource_id": 360,
@@ -486,8 +486,14 @@
           "available_slots": [
             {
               "start": "08:30",
-              "end": "23:00",
+              "end": "13:30",
               "start_min": 510,
+              "end_min": 810
+            },
+            {
+              "start": "14:30",
+              "end": "23:00",
+              "start_min": 870,
               "end_min": 1380
             }
           ],
@@ -497,6 +503,12 @@
               "end": "8:30am",
               "start_min": 480,
               "end_min": 510
+            },
+            {
+              "start": "1:30pm",
+              "end": "2:30pm",
+              "start_min": 810,
+              "end_min": 870
             }
           ]
         },
