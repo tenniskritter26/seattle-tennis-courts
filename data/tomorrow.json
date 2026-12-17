@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "captured_at": "2026-12-16T21:17:02.054371-08:00",
-  "captured_at_display": "December 16, 2026 at 9:17 PM PST",
+  "date": "2026-12-18",
+  "captured_at": "2026-12-17T04:41:12.368194-08:00",
+  "captured_at_display": "December 17, 2026 at 4:41 AM PST",
   "window": "8:00am \u2013 4:00pm",
   "parks": {
     "Bryant Playground": {
@@ -473,14 +473,8 @@
           "available_slots": [
             {
               "start": "08:30",
-              "end": "11:30",
-              "start_min": 510,
-              "end_min": 690
-            },
-            {
-              "start": "12:30",
               "end": "23:00",
-              "start_min": 750,
+              "start_min": 510,
               "end_min": 1380
             }
           ],
@@ -490,12 +484,6 @@
               "end": "8:30am",
               "start_min": 480,
               "end_min": 510
-            },
-            {
-              "start": "11:30am",
-              "end": "12:30pm",
-              "start_min": 690,
-              "end_min": 750
             }
           ]
         },
