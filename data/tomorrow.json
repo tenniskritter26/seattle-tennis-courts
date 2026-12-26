@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "captured_at": "2026-12-25T21:16:22.837856-08:00",
-  "captured_at_display": "December 25, 2026 at 9:16 PM PST",
+  "date": "2026-12-27",
+  "captured_at": "2026-12-26T04:41:51.575126-08:00",
+  "captured_at_display": "December 26, 2026 at 4:41 AM PST",
   "window": "8:00am \u2013 4:00pm",
   "parks": {
     "Bryant Playground": {
@@ -206,12 +206,25 @@
           "available_slots": [
             {
               "start": "07:00",
-              "end": "22:00",
+              "end": "15:00",
               "start_min": 420,
+              "end_min": 900
+            },
+            {
+              "start": "16:00",
+              "end": "22:00",
+              "start_min": 960,
               "end_min": 1320
             }
           ],
-          "reserved_in_window": []
+          "reserved_in_window": [
+            {
+              "start": "3:00pm",
+              "end": "4:00pm",
+              "start_min": 900,
+              "end_min": 960
+            }
+          ]
         },
         "Court 08": {
           "resource_id": 360,
@@ -512,7 +525,7 @@
   },
   "summary": {
     "total_courts": 35,
-    "courts_with_reservations": 2,
-    "courts_fully_free": 33
+    "courts_with_reservations": 3,
+    "courts_fully_free": 32
   }
 }
